@@ -1,6 +1,6 @@
 <!--lint ignore awesome-gitbook-age-->
 <a href="https://www.convex.dev/">
-  <img src="https://raw.githubusercontent.com/convex/awesome-convex/main/awesome-convex-logo.svg" align="right" width="200" alt="Convex logo" />
+  <img src="https://raw.githubusercontent.com/Abdssamie/awesome-convex/main/logos/SVG/logo-color.svg" align="right" width="200" alt="Convex logo" />
 </a>
 
 # Awesome Convex  [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
