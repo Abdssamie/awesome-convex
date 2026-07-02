@@ -61,6 +61,7 @@
 - [Next.js Starter Kit with Convex](https://github.com/acelords/nextjs-starter-kit-convex) - Modern Next.js 15 + Tailwind + Convex
 - [Next.js + Clerk Template](https://github.com/get-convex/convex-nextauth-template) - Auth.js (NextAuth) integration
 - [Turbo Monorepo](https://github.com/get-convex/turbo-expo-nextjs-clerk-convex-monorepo) - Turborepo with Next.js, Expo, Clerk
+- [Product Plate](https://github.com/rodrgds/productplate) - SvelteKit and Convex starter with auth, billing, realtime data, AI, tests, and deployment setup
 
 ### AI Templates
 
